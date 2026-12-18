@@ -1,0 +1,11 @@
+*************************** 1. row ***************************
+           id: 1
+  select_type: SIMPLE
+        table: movies
+         type: ref
+possible_keys: idx_movies_genre
+          key: idx_movies_genre
+      key_len: 402
+          ref: const
+         rows: 91
+        Extra: Using index condition

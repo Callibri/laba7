@@ -1,0 +1,11 @@
+*************************** 1. row ***************************
+           id: 1
+  select_type: SIMPLE
+        table: movies
+         type: ALL
+possible_keys: NULL
+          key: NULL
+      key_len: NULL
+          ref: NULL
+         rows: 1005
+        Extra: Using where
